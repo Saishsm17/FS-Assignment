@@ -1,0 +1,25 @@
+#parent{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.grid{
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    height: 150px;
+    width: 370px;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    padding-bottom: 5px;
+    
+}
+
+.heading{
+    display: flex;
+    justify-content: space-between;
+}
+
+p{
+    color: grey;
+}

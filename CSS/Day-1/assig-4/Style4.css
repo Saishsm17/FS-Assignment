@@ -1,0 +1,31 @@
+h1 {
+    text-align: center;
+    color: rgb(210, 139, 45);
+}
+
+p {
+    text-align: center;
+}
+
+#parent{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.child{
+    border: solid 1px white;
+    height: 200px;
+    width: 300px;
+}
+
+img{
+    height: 200px;
+    width: 300px;
+}
+h2{
+    text-align: center;
+}
+.Rooms{
+    color: rgb(208, 121, 22);
+}

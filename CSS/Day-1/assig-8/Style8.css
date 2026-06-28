@@ -1,0 +1,54 @@
+#parent{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.pet{
+    text-align: center;
+    height: 90px;
+    width: 150px;
+}
+
+img{
+    height: 100px;
+    width: 150px;
+}
+
+h1{
+    text-align: center;
+}
+
+p{
+    text-align: center;
+    color: grey;
+    margin-bottom: 50px;
+}
+
+#parent2{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.dog{
+    
+    height: 250px;
+    width: 300px;
+}
+
+.doc{
+    height: 110px;
+    width: 150px;
+}
+
+.sm{
+    text-align: left;
+}
+
+#parent3{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}

@@ -1,0 +1,83 @@
+#parent {
+    display: flex;
+    justify-content: space-between;
+    text-align: left;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    background-color: darkblue;
+    border-radius: 10px;
+    padding-left: 20px;
+    margin-bottom: 40px;
+}
+
+.child {
+    
+    height: 200px;
+    width: 100%;
+    background-color: darkblue;
+    color: white;
+    border-radius: 50px;
+}
+
+.photo {
+    display: flex;
+    height: 200px;
+    width: 50%;
+
+}
+
+#parent2 {
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.child2 {
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    height: 310px;
+    width: 200px;
+    margin-bottom: 20px;
+}
+
+.doc {
+    height: 200px;
+    width: 200px;
+
+}
+
+p {
+    color: grey;
+}
+
+.book {
+    text-align: center;
+}
+
+.clin {
+    color: black;
+    text-align: center;
+}
+
+
+#parent3 {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    
+}
+
+.child3 {
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    height: 340px;
+    width: 300px;
+    margin-bottom: 40px;
+    margin: 20px;
+}
+
+.patient {
+    height: 250px;
+    width: 300px;
+}
+
+.sam{
+    color: black;
+}

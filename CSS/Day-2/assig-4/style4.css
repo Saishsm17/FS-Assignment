@@ -1,0 +1,43 @@
+h1{
+    text-align: center;
+}
+
+p{
+    text-align: center;
+    color: grey;
+}
+
+#parent{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.child{
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    height: 300px;
+    width: 270px;
+    padding: 1%;
+    text-align: center;
+    margin-top: 50px;
+    
+    
+}
+
+.om{
+    color: green;
+}
+
+.adi{
+    color: grey;
+}
+
+.sam{
+    color: grey;
+}
+
+.manu{
+    color: blue;
+    background-color: azure;
+    border: 2px solid blue;
+}

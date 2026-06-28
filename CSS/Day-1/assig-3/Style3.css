@@ -1,0 +1,44 @@
+#parent{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.child{
+    border: solid 1px white;
+    height: 400px;
+    width: 300px ;
+}
+img{
+    height: 200px;
+    width: 300px;
+}
+
+
+
+
+
+.content{
+    padding: 20px;
+}
+
+.category{
+    color: gray;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.content h2{
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.para{
+    color: gray;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.content a{
+    color: black;
+    font-weight: bold;
+}

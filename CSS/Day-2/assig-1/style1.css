@@ -1,0 +1,96 @@
+#parent{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+    margin-bottom: 70px;
+}
+
+.head{
+    text-align:center;
+    
+}
+.pt1{
+    margin-left: 40px;
+    height: 80px;
+    width: 150px;
+    background-color: blueviolet;
+    color: white;
+
+}
+
+.child{
+    width: 50%;
+    display: flex;
+    justify-content:space-evenly;
+    flex-wrap: wrap;
+    
+}
+
+.lab{
+    color: blue;
+}
+
+#parent2{
+    display: flex;    
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+
+
+
+.om{
+    color: blue;
+}
+
+.sam{
+    color: grey;
+    margin-bottom: 50px;
+}
+
+
+.pt3{
+    
+    height: 120px;
+    width: 450px;
+    display: flex;
+}
+
+.yt{
+    height: 120px;
+}
+
+.pt4{
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.box{
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 20px;
+    margin-top: 10px;
+    height: 570px;
+    width: 60%;
+    flex-wrap: wrap;
+}
+
+.grid{
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    height: 270px;
+    width: 250px;
+    text-align: center;
+}
+
+.study{
+    height: 100px;
+    width: 120px;
+
+}
+
+
+p{
+    color: grey;
+}

@@ -1,0 +1,21 @@
+#parent{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.child{
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+    height: 240px;
+    width: 310px;
+    margin-bottom: 20px;
+}
+
+img{
+    height: 120px;
+    width: 310px;
+}
+
+p{
+    color: grey;
+}
